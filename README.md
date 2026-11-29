@@ -16,7 +16,7 @@
   <img src="assets/contributions-light.gif" width="1080" alt="An alien pilots a UFO that clears contribution tiles as it flies, dodges asteroids, and duels a rival. The calendar fills again between flights.">
 </picture>
 
-[View current activity on GitHub](https://github.com/tnaw04#contribution-calendar).
+[View current activity on GitHub](https://github.com/tnaw04#contribution-calendar). The UFO calendar refreshes every three hours. [Run a manual refresh](https://github.com/tnaw04/tnaw04/actions/workflows/refresh-ufo.yml).
 
 ## Dev Log
 
