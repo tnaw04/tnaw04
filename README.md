@@ -18,19 +18,8 @@
 
 [View current activity on GitHub](https://github.com/tnaw04#contribution-calendar).
 
-## Selected Projects
+## Dev Log
 
-<table>
-  <tr>
-    <th align="left" width="50%"><a href="https://github.com/tnaw04/Background-desktop">Background Desktop</a></th>
-    <th align="left" width="50%"><a href="https://github.com/tnaw04/XLA_edge-detection">XLA Edge Detection</a></th>
-  </tr>
-  <tr>
-    <td valign="top"><a href="https://github.com/tnaw04/Background-desktop"><img src="https://raw.githubusercontent.com/tnaw04/Background-desktop/main/demo/face-dark.png" width="400" alt="Dark ASCII portrait rendered as a desktop wallpaper"></a></td>
-    <td valign="top"><a href="https://github.com/tnaw04/XLA_edge-detection"><img src="https://raw.githubusercontent.com/tnaw04/XLA_edge-detection/main/docs/lane-detection-demo.jpg" width="400" alt="OpenCV lane detection overlay on a sample road video"></a></td>
-  </tr>
-  <tr>
-    <td valign="top">An animated ASCII wallpaper with a GNOME Wayland mode and pointer tracking on X11.<br><br><a href="https://github.com/tnaw04/Background-desktop#quick-start">Quick start</a> · <a href="https://github.com/tnaw04/Background-desktop/blob/main/README.vi.md">Tiếng Việt</a></td>
-    <td valign="top">An OpenCV desktop app for edge detection, object counting, and finding road lanes in video.<br><br><a href="https://github.com/tnaw04/XLA_edge-detection#quick-start">Quick start</a> · <a href="https://github.com/tnaw04/XLA_edge-detection#sample-videos">Sample videos</a></td>
-  </tr>
-</table>
+- **Nov 29, 2026** · Contribution tiles stay cleared until the UFO starts its next flight. [Animation update](https://github.com/tnaw04/tnaw04/commit/cd737296943b9ad524917aaef74ce63f644c7ba1)
+- **Nov 29, 2026** · Added a before-and-after lane detection demo from a sample road clip. [OpenCV demo](https://github.com/tnaw04/XLA_edge-detection/commit/917ecf15c81f2a372a3fd0216bb495f58cb332b2)
+- **Nov 27, 2026** · Wide avatars keep their original aspect ratio on GNOME Wayland. [Wallpaper update](https://github.com/tnaw04/Background-desktop/commit/862d68b6b6409c2847fc5b753c3d918ac41ea168)
