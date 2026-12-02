@@ -1,8 +1,8 @@
 {
-  "total": 507,
-  "daily_total": 507,
+  "total": 514,
+  "daily_total": 514,
   "first_date": "2025-11-30",
-  "last_date": "2026-12-01",
+  "last_date": "2026-12-02",
   "levels": [
     0,
     0,
@@ -370,6 +370,7 @@
     1,
     2,
     4,
-    2
+    3,
+    0
   ]
 }
